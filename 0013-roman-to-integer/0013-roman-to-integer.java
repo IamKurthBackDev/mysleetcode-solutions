@@ -1,5 +1,6 @@
 class Solution {
     public int romanToInt(String s) {
+        
         int num[] = new int[s.length()];
         for (int i = 0; i < s.length(); i++) {
             switch(s.charAt(i)) {
